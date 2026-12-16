@@ -1,0 +1,300 @@
+
+/* ========================================
+   BAKERY POS - GLOBAL DESIGN
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #faf6f0;
+    margin: 0;
+    color: #463126;
+}
+
+a {
+    color: #80543f;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #503629;
+}
+
+/* ========================================
+   LOGIN DESIGN
+======================================== */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    background:
+        radial-gradient(circle at top left, #f0dfcf, transparent 40%),
+        #faf6f0;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 38px 35px;
+    background: #ffffff;
+    border: 1px solid #eee2d7;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(80, 54, 41, 0.10);
+    text-align: center;
+}
+
+.login-box h1,
+.login-box h2 {
+    color: #503629;
+    margin: 8px 0 12px;
+}
+
+.login-box h1 {
+    font-size: 28px;
+}
+
+.login-box h2 {
+    font-size: 23px;
+}
+
+.login-box p {
+    color: #8a7567;
+    font-size: 14px;
+}
+
+/* ========================================
+   SIGNUP DESIGN
+======================================== */
+
+.signup-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    background:
+        radial-gradient(circle at top right, #f0dfcf, transparent 40%),
+        #faf6f0;
+}
+
+.signup-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #eee2d7;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(80, 54, 41, 0.10);
+    text-align: center;
+}
+
+.bakery-logo {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.signup-card h1 {
+    font-size: 27px;
+    color: #503629;
+    margin: 5px 0 20px;
+}
+
+.signup-card h2 {
+    font-size: 21px;
+    color: #463126;
+    margin-bottom: 8px;
+}
+
+.signup-card .subtitle {
+    font-size: 14px;
+    color: #8a7567;
+    margin-bottom: 25px;
+}
+
+.signup-card form {
+    text-align: left;
+}
+
+/* ========================================
+   FORM LABELS
+======================================== */
+
+label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #503629;
+}
+
+/* ========================================
+   INPUT FIELDS
+======================================== */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #e4d5c8;
+    border-radius: 8px;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background: #fffdfa;
+    color: #463126;
+    transition: 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #80543f;
+    box-shadow: 0 0 0 3px rgba(128, 84, 63, 0.10);
+}
+
+.signup-card input {
+    margin-top: 0;
+}
+
+/* ========================================
+   PASSWORD FIELD
+======================================== */
+
+.password-field {
+    position: relative;
+    width: 100%;
+}
+
+.password-field input {
+    padding-right: 48px;
+}
+
+.password-field .show-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    margin: 0;
+    padding: 4px;
+    background: transparent;
+    color: #80543f;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.password-field .show-password:hover {
+    background: #f5e9dd;
+    color: #503629;
+}
+
+.password-field .show-password svg {
+    width: 21px;
+    height: 21px;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #503629;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #80543f;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.signup-card form > button[type="submit"] {
+    margin-top: 25px;
+    padding: 13px;
+    font-size: 15px;
+}
+
+/* ========================================
+   MESSAGES
+======================================== */
+
+.signup-message {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.signup-message.error {
+    background: #fde5e2;
+    color: #a52b22;
+}
+
+.signup-message.success {
+    background: #e5f3e8;
+    color: #28643a;
+}
+
+/* ========================================
+   LOGIN LINK
+======================================== */
+
+.login-link {
+    margin-top: 23px;
+    font-size: 13px;
+    color: #8a7567;
+}
+
+.login-link a {
+    color: #80543f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 480px) {
+    .signup-card,
+    .login-box {
+        padding: 25px 20px;
+    }
+
+    .signup-card h1,
+    .login-box h1 {
+        font-size: 24px;
+    }
+}
