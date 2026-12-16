@@ -25,3 +25,10 @@ desktop.ini
 # Database backups
 *.sql
 *.sql.zip
+
+# Private database configuration
+/database.php
+/config.php
+
+# Private configuration folder
+/config/*.php
